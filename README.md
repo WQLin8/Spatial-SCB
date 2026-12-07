@@ -202,3 +202,9 @@ according to the available memory.
 ## Citation
 
 If you use or adapt this code, please cite the associated study.
+
+## Contact
+
+If you encounter any issues or have questions, please feel free to contact me:
+
+**Email:** [wlin8@tulane.edu](mailto:wlin8@tulane.edu)
